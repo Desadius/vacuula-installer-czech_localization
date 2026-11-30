@@ -235,6 +235,7 @@ jobs:
           name: ${{ env.APP_NAME }}-${{ matrix.label }}
           path: ${{ env.APP_NAME }}-*
           if-no-files-found: error
+          retention-days: 3
 
   # Only runs for a "release:" commit. Gathers the per-OS installers
   # produced above and attaches them to a GitHub Release.
